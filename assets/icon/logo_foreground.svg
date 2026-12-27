@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
-  <defs>
-  <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#000000" flood-opacity="0.22"/></filter><linearGradient id="fg" x1="256" y1="220" x2="768" y2="800" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#FEF3C7"/></linearGradient>
-  </defs>
-  <g filter="url(#sh)"><path d="M 276.4 376.0 A 272.0 272.0 0 0 1 747.6 376.0" fill="none" stroke="#A7F3D0" stroke-width="32" stroke-linecap="round"/><path d="M 714 338 L 762 406 L 682 402 Z" fill="#A7F3D0"/><path d="M 747.6 648.0 A 272.0 272.0 0 0 1 276.4 648.0" fill="none" stroke="#A7F3D0" stroke-width="32" stroke-linecap="round"/><path d="M 310 686 L 262 618 L 342 622 Z" fill="#A7F3D0"/><circle cx="512" cy="512" r="204" fill="#FFFFFF" fill-opacity="0.14"/><path d="M 404 366 H 620 M 404 446 H 620 M 454 366 C 546 366 566 492 444 514 L 594 676" fill="none" stroke="url(#fg)" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect x="280" y="348" width="368" height="84" rx="42" fill="#3F6212"/>
+  <polygon points="604,284 756,390 604,496" fill="#3F6212"/>
+  <rect x="376" y="592" width="368" height="84" rx="42" fill="#84CC16"/>
+  <polygon points="420,528 268,634 420,740" fill="#84CC16"/>
 </svg>

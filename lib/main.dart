@@ -20,7 +20,7 @@ class UdhaarApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return UiApp(
-      title: 'Udhaar',
+      title: 'Ledger',
       home: HomeScreen(store: store),
     );
   }
