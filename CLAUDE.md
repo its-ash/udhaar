@@ -1,4 +1,4 @@
-# Ledger (package: udhaar / com.itsash.udhaar)
+# Udhaar (package: udhaar / com.itsash.udhaar)
 
 Offline personal lending ledger: who owes you, whom you owe. Pure Flutter, no native code.
 
@@ -40,7 +40,7 @@ Offline personal lending ledger: who owes you, whom you owe. Pure Flutter, no na
 
 ## Release (Ash Store)
 
-- `store.json` (id `udhaar`, repo its-ash/ledger), `store.mk`, `index.html` + `CNAME` (`ledger.itsash.in`).
+- `store.json` (id `udhaar`, repo its-ash/udhaar), `store.mk`, `index.html` + `CNAME` (`udhaar.itsash.in`).
   See `../ash-store/store-kit/STORE.md`.
-- `make deploy` = bump version → build → commit, tag, push → GitHub release with `ledger.apk`.
+- `make deploy` = bump version → build → commit, tag, push → GitHub release with `udhaar.apk`.
 - Do not edit `store.mk` here. Edit `../ash-store/store-kit/store.mk`, then run `make store-sync` at the workspace root.

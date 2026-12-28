@@ -1,4 +1,4 @@
-STORE_ID := ledger
+STORE_ID := udhaar
 
 .PHONY: run build clean test
 
@@ -16,10 +16,10 @@ clean:
 	rm -rf dist
 
 # deploy, release, bump, store-check, store-meta, version
-EXTRA_ASSETS := dist/udhaar.apk
+EXTRA_ASSETS := dist/ledger.apk
 RELEASE_DEPS := legacy-asset
 
 legacy-asset:
-	@mkdir -p dist && cp "$(APK)" dist/udhaar.apk
+	@mkdir -p dist && cp "$(APK)" dist/ledger.apk
 
 include store.mk

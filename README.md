@@ -1,8 +1,8 @@
-# Ledger
+# Udhaar
 
 Keep track of who owes you and whom you owe. Send a polite UPI reminder in one tap.
 
-**[Website](https://ledger.itsash.in)** · **[Download APK](https://github.com/its-ash/ledger/releases/latest/download/ledger.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
+**[Website](https://udhaar.itsash.in)** · **[Download APK](https://github.com/its-ash/udhaar/releases/latest/download/udhaar.apk)** · Get it in **[Ash Store](https://store.itsash.in)**
 
 ## Features
 
@@ -17,8 +17,8 @@ Keep track of who owes you and whom you owe. Send a polite UPI reminder in one t
 
 ## Install
 
-- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Ledger from it.
-- **APK**: download the [latest APK](https://github.com/its-ash/ledger/releases/latest/download/ledger.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
+- **Ash Store**: install [Ash Store](https://store.itsash.in) once, then install and update Udhaar from it.
+- **APK**: download the [latest APK](https://github.com/its-ash/udhaar/releases/latest/download/udhaar.apk) on your phone and open it. Allow your browser to install unknown apps if Android asks.
 
 Requires Android 8.0 (API 26) or later. Allow notifications when Android asks to get due-date reminders.
 
@@ -37,7 +37,7 @@ make deploy   # bump version, build, tag, push, GitHub release (see store.mk)
 
 `make deploy` follows the Ash Store kit (`store.mk`, `store.json`): it bumps the
 version in `pubspec.yaml`, builds, commits, tags `vX.Y.Z`, pushes, and publishes
-a GitHub release with `ledger.apk`. Ash Store and the website pick up the new
+a GitHub release with `udhaar.apk`. Ash Store and the website pick up the new
 version from that release.
 
 ## Project layout

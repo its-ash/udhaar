@@ -61,7 +61,7 @@ class _HomeScreenState extends State<HomeScreen> {
       builder: (context, _) {
         return UiScaffold(
           appBar: UiAppBar(
-            title: 'Ledger',
+            title: 'Udhaar',
             actions: [
               UiIconButton(Icons.ios_share_rounded, tooltip: 'Export CSV', onPressed: _export),
               UiIconButton(
